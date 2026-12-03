@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>杨圣洁 | 个人主页</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav">
+            <span class="nav-logo">YSJ<span class="dot">.dev</span></span>
+            <ul class="nav-list">
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#skills">技能</a></li>
+                <li><a href="#projects">项目</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <p class="eyebrow">HELLO, WORLD</p>
+                <h1 class="hero-title">我是 杨圣洁</h1>
+                <p class="hero-subtitle">人工智能 · 本科在读</p>
+                <p class="hero-desc">
+                    喜欢把想法写成代码，也喜欢把代码写成看得见的界面。
+                    目前专注于 Web 前端开发，正在补数据结构与算法的底子。
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-solid" href="#projects">看看我的项目</a>
+                    <a class="btn btn-outline" href="#contact">联系我</a>
+                </div>
+            </div>
+            <figure class="hero-photo">
+                <img src="images/avatar.png" alt="个人头像">
+                <figcaption>图 1 个人头像（自选图片）</figcaption>
+            </figure>
+        </section>
+
+        <section class="block" id="about">
+            <h2 class="block-title">关于我</h2>
+            <p class="block-text">
+                我是成都信息工程大学人工智能专业的大二学生，日常在 Windows 上用 VS Code 写代码。
+                学习路线从 C 语言、数据结构一路走到 HTML / CSS / JavaScript，比起背语法，
+                我更喜欢通过做一个小项目把知识串起来。
+            </p>
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="info-label">所在城市</span>
+                    <span class="info-value">四川 · 成都</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">主力工具</span>
+                    <span class="info-value">VS Code + Live Preview + Chrome DevTools</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">正在学</span>
+                    <span class="info-value">响应式布局、Flex / Grid、JavaScript DOM</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">业余爱好</span>
+                    <span class="info-value">骑行、独立游戏、折腾装机</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="block" id="skills">
+            <h2 class="block-title">技能栈</h2>
+            <div class="card-grid">
+                <article class="card">
+                    <h3>语言基础</h3>
+                    <p>C / C++ 基础语法与指针，能独立完成数组、结构体、矩阵类题目。</p>
+                    <ul class="tags">
+                        <li>C</li>
+                        <li>C++</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <h3>前端</h3>
+                    <p>语义化 HTML 结构、CSS 盒模型与 Flex 布局，理解结构与表现分离。</p>
+                    <ul class="tags">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>Flex</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <h3>工程与工具</h3>
+                    <p>Git 基础协作流程，VS Code 工作区管理，浏览器开发者工具调试。</p>
+                    <ul class="tags">
+                        <li>Git</li>
+                        <li>VS Code</li>
+                        <li>DevTools</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="block" id="projects">
+            <h2 class="block-title">项目经历</h2>
+            <div class="card-grid">
+                <article class="card">
+                    <h3>个人主页</h3>
+                    <p>用原生 HTML + CSS 搭建的静态主页，变量化配色，移动端自适应。</p>
+                    <p class="card-meta">2026.12 · 单人</p>
+                </article>
+                <article class="card">
+                    <h3>学生成绩管理系统</h3>
+                    <p>C 语言结构体加文件读写实现成绩录入、排序与统计，控制台菜单交互。</p>
+                    <p class="card-meta">2026.11 · 课程作业</p>
+                </article>
+                <article class="card">
+                    <h3>图书信息管理</h3>
+                    <p>结构体数组实现图书增删改查与按价格排序，练习指针与字符串处理。</p>
+                    <p class="card-meta">2026.11 · 课程作业</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="block" id="contact">
+            <h2 class="block-title">联系我</h2>
+            <p class="block-text">有合作、实习或者单纯想聊聊技术，都欢迎发邮件给我。</p>
+            <ul class="contact-list">
+                <li><span>邮箱</span><a href="mailto:2927254086@qq.com">2927254086@qq.com</a></li>
+                <li><span>博客</span>懒得更新中</li>
+            </ul>
+        </section>
+    </main>
+</body>
+</html>
